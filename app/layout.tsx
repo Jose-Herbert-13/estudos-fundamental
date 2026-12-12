@@ -1,33 +1,34 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import Link from "next/link";
+import SiteNav from "@/components/SiteNav";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "Estudos-fundamental",
-  description: "Feito por José Herbert",
+  title: { default: "Clube do Saber | Estude brincando", template: "%s | Clube do Saber" },
+  description: "Trilhas do 1º ao 9º ano do Ensino Fundamental, com exemplos, exercícios comentados e revisão no seu ritmo.",
+  appleWebApp: { title: "Clube do Saber", capable: true, statusBarStyle: "default" },
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export const viewport: Viewport = {
+  themeColor: "#f8f6fd",
+};
+
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-br">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+    <html lang="pt-BR">
+      <body>
+        <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
+        <SiteNav />
         {children}
+        <footer className="site-footer">
+          <div className="shell">
+            <span>Clube do Saber · Ensino Fundamental</span>
+            {process.env.CLUBE_ANDROID_BUILD !== "1" && (
+              <Link className="footer-install" href="/instalar">Instalar no celular</Link>
+            )}
+            <span>Feito por José Herbert Andrade Silva</span>
+          </div>
+        </footer>
       </body>
     </html>
   );

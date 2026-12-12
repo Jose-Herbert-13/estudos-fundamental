@@ -1,0 +1,71 @@
+import { studyModules } from "@/data/study-modules";
+
+export const geographyCurriculum = studyModules({
+  "1": [["lugares-trabalho-e-paisagem", "Lugares, rotinas e paisagens", "Geografia dos lugares", "Compare como as crianças vivem e representam lugares.", [
+    ["Viver e conviver", "Compare uma brincadeira de sua casa e uma da escola. Cada lugar tem usos, pessoas e combinados diferentes. Crianças de outras comunidades podem praticar brincadeiras parecidas de outro jeito."],
+    ["Ciclos naturais", "Chuva, luz e sombra mudam as atividades do dia. Registre como a rotina de um lugar se altera num dia de sol e num dia de chuva."],
+    ["Trabalho no cotidiano", "Quem limpa, ensina, transporta ou prepara alimentos realiza trabalhos que ajudam a comunidade. Identifique o lugar e os materiais usados em cada atividade."],
+    ["Pontos de referência e desenhos", "Use portão, árvore ou bebedouro para explicar um trajeto. Um desenho visto de cima mostra posições relativas, como o pátio entre dois prédios."],
+    ["Condições de vida", "Água, sombra, acessos, calçadas e lugares seguros para brincar ajudam a avaliar um espaço. Pessoas podem ter necessidades diferentes no mesmo lugar."],
+  ], ["Desenhe o caminho entre dois lugares conhecidos. Marque um ponto de referência, um local de trabalho e um espaço que ajuda as pessoas a conviver.", "Um caminho entre casa e escola pode passar pela padaria e pela praça. A padaria é um lugar de trabalho; a praça pode ser um espaço de encontro."]]],
+  "2": [["bairro-tempo-e-recursos", "Bairro, deslocamentos e recursos", "Geografia dos lugares", "Observe mudanças no bairro e os usos da água e do solo.", [
+    ["Comunidade, transporte e comunicação", "Pessoas que vivem numa comunidade compartilham serviços e também mantêm costumes de origens diferentes. Identifique meios de transporte e comunicação e os cuidados necessários em cada uso."],
+    ["Mudanças e permanências", "Compare duas fotos do mesmo lugar em datas diferentes. Uma rua pode ter sido pavimentada e ainda manter a praça usada para encontros."],
+    ["Trabalho ontem e hoje", "Uma atividade pode permanecer enquanto as ferramentas mudam. Compare como mercadorias eram entregues a pé, de bicicleta ou por veículos em momentos diferentes."],
+    ["Orientação e representação", "Mapas, fotos aéreas e desenhos mostram o espaço de modos distintos. Marque a posição de casas, ruas e serviços usando legenda e pontos de referência."],
+    ["Usos da água e do solo", "A água é usada em casas, agricultura e serviços. O solo permite cultivar ou construir, mas cada uso pode afetar infiltração, erosão e qualidade da água."],
+  ], ["Escolha um trabalho de seu bairro e pergunte como era feito antes. Registre uma coisa que mudou e outra que permaneceu.", "Na entrega de pães, o transporte pode mudar de bicicleta para carro, enquanto o objetivo de levar alimentos aos moradores continua."]]],
+  "3": [["campo-cidade-producao-e-ambiente", "Campo, cidade, produção e ambiente", "Geografia dos lugares", "Relacione paisagens, produção, circulação e consumo.", [
+    ["Campo e cidade", "Campo e cidade têm atividades e espaços distintos e se conectam pelo transporte, comércio e serviços. Nem todo campo produz a mesma coisa, nem toda cidade tem os mesmos serviços."],
+    ["Paisagens naturais e transformadas", "Uma ponte, uma lavoura ou um conjunto de casas altera a paisagem. Compare elementos naturais e construídos e pergunte para quem e por que a mudança aconteceu."],
+    ["Matéria-prima e indústria", "Algodão colhido pode virar fio, tecido e roupa. Identifique em que etapa ocorre a transformação e em que etapa o produto apenas muda de lugar."],
+    ["Mapas e legendas", "Mapa, croqui e foto aérea representam lugares de modos diferentes. Consulte a legenda para interpretar símbolos e compare o ângulo de visão."],
+    ["Consumo e impactos", "Produtos circulam até o consumidor e geram resíduos. Uso responsável da água, redução de desperdício e destinos adequados diminuem alguns impactos sobre solo e rios."],
+  ], ["Escolha um produto usado em casa e desenhe seu caminho: matéria-prima, transformação, transporte, loja e descarte.", "Para pão, uma cadeia possível é trigo, farinha, padaria, venda e sobra destinada corretamente. As etapas podem ocorrer em lugares diferentes."]]],
+  "4": [["territorio-cultura-e-ambiente", "Território brasileiro, trabalho e ambiente", "Geografia do Brasil", "Estude migrações, divisões territoriais, mapas e conservação.", [
+    ["Diversidade cultural e migrações", "Mudanças de residência dentro e fora do país influenciam formas de viver, falar e trabalhar. Compare trajetos e motivos sem presumir uma experiência igual para todos."],
+    ["Territórios e povos", "A organização do território envolve municípios, estados e União. Povos indígenas e comunidades quilombolas mantêm relações históricas e culturais com seus territórios."],
+    ["Participação social", "Moradores podem tratar de problemas locais por conselhos, associações, reuniões da comunidade e outros canais de participação. Identifique qual instituição responde pelo serviço analisado."],
+    ["Campo, cidade e cadeias de trabalho", "Serviços, alimentos, matérias-primas e ferramentas circulam entre campo e cidade. Compare quem trabalha em cada etapa de produção, distribuição e consumo."],
+    ["Mapas e direções", "Use rosa dos ventos, legenda, título e escala. Distinga o que o mapa representa, a direção de um lugar em relação ao outro e a relação entre medida desenhada e real."],
+    ["Conservação e degradação", "Ocupação de margens, resíduos e retirada de vegetação podem alterar paisagens. Compare fotos e registros para investigar mudanças e propostas de conservação."],
+  ], ["Explique como a falta de coleta perto de um rio afeta o bairro. Indique duas fontes e um canal para apresentar uma proposta.", "Compare imagens e registros da coleta. Resíduos podem chegar ao rio pelo escoamento após chuvas. Uma associação ou canal municipal pode receber proposta de rota ou frequência de coleta."]]],
+  "5": [["urbanizacao-redes-e-qualidade-de-vida", "População, cidades e qualidade ambiental", "Geografia do Brasil", "Compare redes urbanas, população, tecnologia e serviços.", [
+    ["Dinâmica e desigualdades", "Nascimentos, mortes e migrações alteram a população. Antes de comparar grupos, confira como o dado foi coletado. Diferenças culturais não explicam sozinhas desigualdades de acesso a serviços."],
+    ["Cidades e redes", "As cidades se conectam pelo comércio, transporte, comunicação e serviços. Crescimento de bairros modifica tempo de viagem e demanda por moradia, saneamento e áreas de convivência."],
+    ["Trabalho, tecnologia e energia", "Máquinas e serviços digitais mudam tarefas e criam outras. Examine quais fontes de energia suportam as atividades e quem tem condições de participar da mudança."],
+    ["Mapas e imagens de satélite", "Compare duas imagens da mesma cidade em datas compatíveis. Diferenças de vegetação, ruas e áreas construídas ajudam a acompanhar a expansão."],
+    ["Poluição e gestão", "Poluição do ar, da água, sonora ou visual tem fontes distintas. O planejamento e a participação social ajudam a identificar problemas e propostas de melhoria."],
+  ], ["Compare dois bairros com populações parecidas, mas tempos muito diferentes para chegar à escola. Indique dois dados e uma proposta.", "Use a distância e a frequência do transporte. A distância pode ser parecida e a linha de ônibus irregular. Uma conexão mais frequente pode reduzir o tempo de espera."]]],
+  "6": [["paisagem-relevo-clima-e-cartografia", "Paisagem, relevo, clima e cartografia", "Geografia física e humana", "Investigue componentes naturais e modos de representar o espaço.", [
+    ["Paisagem e identidade", "Um lugar carrega memórias e diferentes usos. Compare a paisagem de um bairro em épocas diferentes e pergunte como grupos distintos ocupam, reconhecem e transformam o espaço."],
+    ["Tempo, clima e relevo", "Tempo atmosférico descreve condições momentâneas; clima, padrões em períodos longos. Relevo e circulação de ar influenciam temperatura e chuva."],
+    ["Solo, água e biodiversidade", "Água, rochas, organismos e clima interagem na formação dos solos e nas paisagens. Em bacias hidrográficas, ações a montante podem afetar locais rio abaixo."],
+    ["Trabalho e transformação espacial", "Atividades como agricultura, construção e extração mudam o solo e a vegetação. Compare benefícios e custos para grupos e ambientes diferentes."],
+    ["Cartografia e imagens", "Observe escala, orientação, projeção e legenda. Use perfis e mapas para representar altitude e imagens para investigar mudanças."],
+    ["Atividade humana e clima", "Cobertura vegetal, construções e fontes de poluição influenciam condições ambientais. Compare dados da mesma época e situações semelhantes antes de afirmar que uma diferença foi causada por uma ação."],
+  ], ["Escolha dois pontos da mesma cidade, um muito arborizado e outro pavimentado. Planeje uma comparação de temperatura.", "Meça em horários equivalentes, usando o mesmo instrumento e condições comparáveis. Registre sombra, cobertura do solo e outros fatores que possam alterar a leitura."]]],
+  "7": [["brasil-formacao-producao-e-biomas", "Formação do Brasil, produção e biomas", "Geografia do Brasil", "Compare regiões, redes produtivas, trabalho e biodiversidade.", [
+    ["Formação territorial", "A fronteira brasileira atual é resultado de processos históricos, acordos e conflitos. Ela não corresponde aos limites dos territórios de todos os povos que existiam antes da colonização."],
+    ["População e diversidade", "Mapas de densidade, migração e urbanização mostram distribuições, mas suas médias podem esconder diferenças dentro dos territórios."],
+    ["Produção, circulação e consumo", "Cadeias produtivas conectam extração, fabricação, transporte e mercado. Determine os pontos da cadeia e compare como os benefícios e impactos se distribuem."],
+    ["Trabalho e desigualdade", "Dados de trabalho formal, renda e acesso a serviços podem indicar desigualdades. Compare o período, a escala e quem está incluído no levantamento."],
+    ["Mapas temáticos e biodiversidade", "Cruze mapas de vegetação, clima, população e uso do solo, mantendo a escala em mente. Diferencie biomas e estude efeitos da ocupação e das estratégias de conservação."],
+  ], ["Compare dois mapas de uma mesma região, um de vegetação e outro de produção. Escreva uma relação possível e indique como verificá-la.", "Áreas de produção podem coincidir com mudanças na vegetação. Compare imagens de datas variadas e registros de uso do solo antes de alegar causalidade."]]],
+  "8": [["populacao-e-redes-nas-americas-e-africa", "População, trabalho e redes nas Américas e África", "Geografia mundial", "Estude fluxos populacionais, cidades, produção e diversidade ambiental.", [
+    ["Distribuição populacional e migrações", "A população varia em densidade, idade e concentração urbana. Investigue migrações internas e internacionais com dados de origem, destino e período e diferencie mudanças voluntárias e deslocamentos forçados."],
+    ["Ordem econômica e organizações", "Empresas e organizações internacionais articulam países por comércio, acordos e regras. O Brasil participa de redes e blocos com diferentes objetivos."],
+    ["América Latina e África", "Compare territórios por recursos, produção, urbanização e condições de vida. Os países e as regiões no interior de cada continente são variados."],
+    ["Meios técnicos e cadeias produtivas", "Infraestrutura, ciência e tecnologia influenciam o lugar de fábricas, portos e atividades agrícolas. Compare como cadeias de mineração, agricultura e indústria conectam espaços."],
+    ["Estados Unidos, Brasil e interculturalidades", "As relações entre países resultam de comércio, política, mídia e migrações. Investigue a diversidade de identidades dentro de cada território."],
+    ["Anamorfoses e diversidade ambiental", "Num mapa de anamorfose, o tamanho visual de cada território representa um dado, como a população. Relacione impactos ambientais às formas de produção e aos tipos de paisagem."],
+  ], ["Planeje comparar deslocamentos populacionais em dois países. Que dados e fonte procuraria? Por que uma foto isolada não bastaria?", "Procure dados com origem, destino e período compatíveis, indicando se a população moveu-se internamente ou entre países. Uma foto retrata apenas um lugar e momento."]]],
+  "9": [["globalizacao-eurasia-e-oceania", "Globalização, Europa, Ásia e Oceania", "Geografia mundial", "Analise integração mundial, cadeias industriais e paisagens.", [
+    ["Hegemonias e intercâmbios", "A expansão europeia deixou marcas na política, na economia e na cultura em diferentes regiões. Examine trocas, conflitos e resistências e trate Ocidente e Oriente como classificações históricas, dependentes do contexto."],
+    ["Integração mundial", "Globalização envolve redes de transportes, produção, informação, cultura e finanças. A integração pode gerar interdependência e distribuir resultados de modo desigual."],
+    ["Corporações e organismos internacionais", "Empresas podem distribuir atividades por vários países. Organismos e acordos internacionais operam com objetivos e escalas diferentes; investigue quem decide e o que está sendo regulado."],
+    ["Trabalho, indústria e recursos", "Uma cadeia pode usar recursos naturais extraídos em um país, transformados em outro e vendidos em vários mercados. Tecnologias mudam o trabalho e podem alterar o consumo e os impactos."],
+    ["Europa, Ásia e Oceania", "Compare ambientes, urbanização e população sem reduzir cada continente a uma identidade ou clima. Investigue relações históricas e culturais, por exemplo, por rotas, diásporas e intercâmbios."],
+    ["Representação e desigualdades", "Mapas temáticos e gráficos usam escalas, projeções e categorias escolhidas. Compare o indicador e a fonte antes de fazer afirmações sobre renda, densidade ou acesso a serviços."],
+  ], ["Mapeie as etapas possíveis de um celular, da extração à venda. Mostre uma forma de interdependência e uma pergunta sobre impactos.", "Um componente pode ser produzido longe da montagem. Uma interrupção na logística pode afetar a produção. Pergunte onde fica o impacto da extração e como esse dado foi medido."]]],
+});

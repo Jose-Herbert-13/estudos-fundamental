@@ -1,17 +1,7 @@
-type Props = {
-  current: number;
-  total: number;
-};
-
-export default function ProgressBar({ current, total }: Props) {
-  const percentage = (current / total) * 100;
-
+export default function ProgressBar({ current, total, label }: { current: number; total: number; label: string }) {
   return (
-    <div className="w-full bg-branco/75 rounded-full h-3 mb-6">
-      <div
-        className="bg-azul h-3 rounded-full transition-all duration-300"
-        style={{ width: `${percentage}%` }}
-      />
+    <div className="meter" role="progressbar" aria-label={label} aria-valuenow={current} aria-valuemax={total}>
+      <span style={{ width: `${(current / total) * 100}%` }} />
     </div>
   );
 }

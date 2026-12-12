@@ -17,7 +17,7 @@ export const questions: {
       {
         id: 2,
         statement: "Qual tem acento?",
-        options: ["lapis", "lápis", "lapís", "lapi"],
+        options: ["lapis", "lápis", "lápiz", "lapi"],
         correctAnswer: 1,
         difficulty: "facil",
       },
@@ -73,7 +73,7 @@ export const questions: {
       {
         id: 10,
         statement: "Qual palavra tem acento?",
-        options: ["avo", "avó", "avoa", "avoá"],
+        options: ["avo", "avó", "avoa", "avoar"],
         correctAnswer: 1,
         difficulty: "facil",
       },
@@ -88,7 +88,7 @@ export const questions: {
       },
       {
         id: 12,
-        statement: "Em qual palavra o 'x' tem som de 's'?",
+        statement: "Em qual palavra o 'x' tem som de 'z'?",
         options: ["exame", "tóxico", "xícara", "axé"],
         correctAnswer: 0,
         difficulty: "medio",
@@ -645,11 +645,11 @@ export const questions: {
       // Dificil (81–90)
       {
         id: 81,
-        statement: `Leia: "Carlos respirou fundo ao ver sua nota."
+        statement: `Leia: "Carlos arregalou os olhos ao ver uma nota que não esperava."
         O que ele provavelmente sentiu?`,
         options: [
           "Alegria",
-          "Surpresa ou preocupação",
+          "Surpresa",
           "Sono",
           "Vontade de brincar"
         ],
@@ -710,7 +710,7 @@ export const questions: {
       },
       {
         id: 86,
-        statement: `Leia: "Ele prometeu estudar, mas passou a tarde jogando."
+        statement: `Leia: "Ele prometeu estudar naquela tarde, mas jogou até a noite sem abrir o caderno."
         Podemos concluir que:`,
         options: [
           "Cumpriu a promessa",
@@ -723,7 +723,7 @@ export const questions: {
       },
       {
         id: 87,
-        statement: `Leia: "A mãe sorriu ao ver o desenho do filho."
+        statement: `Leia: "A mãe sorriu ao ver o desenho do filho e disse: “Você caprichou! Vou pendurá-lo na sala.”"
         O sorriso indica:`,
         options: [
           "Tristeza",
@@ -762,7 +762,7 @@ export const questions: {
       },
       {
         id: 90,
-        statement: `Leia: "Luiza segurava o guarda-chuva mesmo sem chuva."
+        statement: `Leia: "O céu estava escuro. Ao sair de casa, Luiza pegou o guarda-chuva, embora ainda não chovesse."
         Isso indica que ela:`,
         options: [
           "Esqueceu de guardar",
@@ -838,7 +838,7 @@ export const questions: {
       },
       {
         id: 99,
-        statement: "Quantas unidades tem o número 34?",
+        statement: "Qual é o algarismo das unidades em 34?",
         options: ["3", "4", "34", "30"],
         correctAnswer: 1,
         difficulty: "facil",
@@ -926,7 +926,7 @@ export const questions: {
   // Dificil (111–120)
       {
         id: 111,
-        statement: "Qual é o milhar do número 3456?",
+        statement: "Qual algarismo ocupa a casa dos milhares em 3.456?",
         options: ["6", "5", "4", "3"],
         correctAnswer: 3,
         difficulty: "dificil",
@@ -961,7 +961,7 @@ export const questions: {
       },
       {
         id: 116,
-        statement: "Qual número é composto apenas por centenas?",
+        statement: "Qual número tem três centenas e zero dezenas e unidades?",
         options: ["300", "320", "305", "310"],
         correctAnswer: 0,
         difficulty: "dificil",
@@ -982,7 +982,7 @@ export const questions: {
       },
       {
         id: 119,
-        statement: "Qual número tem 5 milhares?",
+        statement: "Qual número tem 5 na casa dos milhares?",
         options: ["500", "5000", "50", "50000"],
         correctAnswer: 1,
         difficulty: "dificil",
@@ -1179,7 +1179,7 @@ export const questions: {
       },
       { 
         id: 146, 
-        statement: "Qual é 15% de 200? (aproximação simples)", 
+        statement: "Uma caixa tem 200 lápis. Se 15 de cada 100 são azuis, quantos lápis azuis há na caixa?",
         options: ["20", "25", "30", "35"], 
         correctAnswer: 2,    
         difficulty: "dificil" 
