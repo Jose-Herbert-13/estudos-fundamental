@@ -1,33 +1,36 @@
 import { NextResponse } from "next/server";
 import { questions } from "@/data/questions";
-
-type Subject = keyof typeof questions;
+import { getTopics, isSubject } from "@/data/curriculum";
+import { isGrade } from "@/data/grades";
 
 export async function GET(request: Request) {
   const { searchParams } = new URL(request.url);
-
-  const subject = searchParams.get("subject") as Subject | null;
+  const subject = searchParams.get("subject");
   const difficulty = searchParams.get("difficulty");
+  const year = searchParams.get("year");
 
-  if (!subject || !(subject in questions)) {
-    return NextResponse.json(
-      { error: "Matéria inválida" },
-      { status: 400 }
-    );
+  if (!subject || !isSubject(subject)) {
+    return NextResponse.json({ error: "Matéria inválida" }, { status: 400 });
   }
 
   if (!difficulty) {
-    return NextResponse.json(
-      { error: "Dificuldade obrigatória" },
-      { status: 400 }
-    );
+    return NextResponse.json({ error: "Dificuldade obrigatória" }, { status: 400 });
   }
 
-  const subjectData = questions[subject];
+  if (year === null) {
+    if (subject !== "portugues" && subject !== "matematica") {
+      return NextResponse.json({ error: "Informe o ano para esta matéria" }, { status: 400 });
+    }
+    return NextResponse.json(Object.values(questions[subject]).flat().filter((q) => q.difficulty === difficulty));
+  }
 
-  const allQuestions = Object.values(subjectData)
-    .flat()
-    .filter((q) => q.difficulty === difficulty);
+  if (!isGrade(year)) {
+    return NextResponse.json({ error: "Ano inválido" }, { status: 400 });
+  }
+
+  const allQuestions = getTopics(year, subject)
+    .flatMap((topic) => topic.questions)
+    .filter((question) => question.difficulty === difficulty);
 
   return NextResponse.json(allQuestions);
 }

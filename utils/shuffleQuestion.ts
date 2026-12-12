@@ -1,17 +1,23 @@
-import { Question } from "@/types/question";
+import type { Question } from "@/types/question";
 
-export function shuffleQuestion(question: Question): Question {
-  const options = [...question.options];
-  const correctOption = options[question.correctAnswer];
-
-  for (let i = options.length - 1; i > 0; i--) {
+export function shuffle<T>(items: readonly T[]): T[] {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
     const j = Math.floor(Math.random() * (i + 1));
-    [options[i], options[j]] = [options[j], options[i]];
+    [result[i], result[j]] = [result[j], result[i]];
   }
+  return result;
+}
+
+export function shuffleQuestion<T extends Question>(question: T): T {
+  const options = shuffle(question.options.map((text, index) => ({
+    text,
+    correct: index === question.correctAnswer,
+  })));
 
   return {
     ...question,
-    options,
-    correctAnswer: options.indexOf(correctOption),
+    options: options.map((option) => option.text),
+    correctAnswer: options.findIndex((option) => option.correct),
   };
 }
