@@ -25,7 +25,7 @@ export default async function SubjectPage({ params }: Props) {
   if (!topics.length) notFound();
   const track = subjects[subject];
   const modules = topics.filter((topic) => topic.module);
-  const exercises = topics.filter((topic) => !topic.module);
+  const exercises = topics.filter((topic) => !topic.module && !topic.moduleSection);
 
   return (
     <main className={`shell inside tone-${subject}`} id="conteudo">

@@ -31,7 +31,7 @@ export default async function YearPage({ params }: Props) {
         <h2 className="section-title" id="subjects-title">Escolha uma matéria</h2>
         <div className="subject-grid year-subjects">
           {getSubjects(year).map((subject) => {
-            const count = getTopics(year, subject).length;
+            const count = getTopics(year, subject).filter((topic) => !topic.moduleSection).length;
             return (
               <article key={subject} className={`subject-card tone-${subject}`}>
                 <div className="subject-card-top">

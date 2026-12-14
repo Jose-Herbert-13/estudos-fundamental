@@ -34,13 +34,17 @@ export default async function GamePage({ params }: {
   const next = lessonLevels[lessonLevels.indexOf(difficulty) + 1];
   const path = activityPath(year, subject, slug, difficulty);
 
+  const back = topic.moduleSection
+    ? { href: `${topicPath(year, subject, topic.moduleSection.parent)}#assunto-${topic.moduleSection.section}`, label: "Voltar ao assunto" }
+    : { href: topicPath(year, subject, slug), label: multiple ? "Escolher nível" : "Voltar à aula" };
+
   return (
     <main className={`shell inside practice-shell tone-${subject}`} id="conteudo">
       <ActivityPractice
         key={path}
         title={topic.name}
         subtitle={multiple ? `${gradeLabel(year)} · Nível ${levels[difficulty].name.toLowerCase()}` : gradeLabel(year)}
-        back={{ href: topicPath(year, subject, slug), label: multiple ? "Escolher nível" : "Voltar à aula" }}
+        back={back}
         activity={{
           path: progressKey(year, subject, topic, difficulty),
           nextPath: next ? activityPath(year, subject, slug, next) : undefined,

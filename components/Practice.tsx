@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useRef, useState, useSyncExternalStore, type FormEvent } from "react";
 import { LuArrowLeft, LuArrowRight, LuBookOpen, LuCheck, LuLightbulb, LuNotebookPen, LuRotateCcw, LuTrophy } from "react-icons/lu";
-import { drawQuestions, splitStatement } from "@/utils/rounds";
+import { drawQuestions, roundSize, splitStatement } from "@/utils/rounds";
 import QuestionCard from "@/components/QuestionCard";
 import ProgressBar from "@/components/ProgressBar";
 import { ReadAloud } from "@/components/ReadAloud";
@@ -28,6 +28,7 @@ export function ActivityPractice(props: PracticeProps) {
 
 export function Practice({ title, subtitle, back, pool, initial, activity, onBack }: PracticeProps) {
   const [round, setRound] = useState(() => initial ?? drawQuestions(pool));
+  const seen = useRef(new Set(round.map(({ id }) => id)));
   const [index, setIndex] = useState(0);
   const [score, setScore] = useState(0);
   const [selected, setSelected] = useState<number | null>(null);
@@ -64,7 +65,16 @@ export function Practice({ title, subtitle, back, pool, initial, activity, onBac
   }
 
   function restart() {
-    setRound(drawQuestions(pool));
+    const unused = pool.filter(({ id }) => !seen.current.has(id));
+    const next = drawQuestions(unused);
+    if (unused.length < Math.min(roundSize, pool.length)) {
+      seen.current.clear();
+      const alreadyInRound = new Set(next.map(({ id }) => id));
+      const refill = drawQuestions(pool.filter(({ id }) => !alreadyInRound.has(id)));
+      next.push(...refill.slice(0, roundSize - next.length));
+    }
+    next.forEach(({ id }) => seen.current.add(id));
+    setRound(next);
     setIndex(0);
     setScore(0);
     setSelected(null);

@@ -18,6 +18,7 @@ import { scienceCurriculum } from "@/data/science-curriculum";
 import { geographyCurriculum } from "@/data/geography-curriculum";
 import { historyCurriculum } from "@/data/history-curriculum";
 import { artsCurriculum, englishCurriculum, physicalEducationCurriculum } from "@/data/languages-curriculum";
+import { moduleExercises } from "@/data/module-exercises";
 import type { Difficulty, Topic } from "@/types/question";
 
 export type { Subject, Topic };
@@ -109,6 +110,10 @@ const catalog = Object.fromEntries(gradeKeys.map((grade) => [grade, {
   ],
 }])) as Record<Grade, Record<Subject, Topic[]>>;
 
+const moduleCatalog = Object.fromEntries(gradeKeys.map((grade) => [grade,
+  Object.fromEntries(subjectKeys.map((subject) => [subject, moduleExercises(grade, subject, catalog[grade][subject])]))
+])) as Record<Grade, Record<Subject, Topic[]>>;
+
 export function isSubject(value: string): value is Subject {
   return Object.hasOwn(subjectCodes, value);
 }
@@ -122,7 +127,7 @@ export function getSubjects(grade: Grade): Subject[] {
 }
 
 export function getTopics(grade: Grade, subject: Subject) {
-  return catalog[grade][subject];
+  return [...catalog[grade][subject], ...moduleCatalog[grade][subject]];
 }
 
 export function getTopic(grade: Grade, subject: Subject, slug: string) {
