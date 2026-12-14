@@ -34,7 +34,12 @@ export default async function TopicPage({ params }: Props) {
     return (
       <main className={`shell inside tone-${subject}`} id="conteudo">
         <PageTitle back={back} title={topic.name} description={topic.description} />
-        <StudyModule module={topic.module} />
+        <StudyModule module={topic.module} exercises={getTopics(year, subject)
+          .filter(({ moduleSection }) => moduleSection?.parent === slug)
+          .map((practice) => ({
+            href: activityPath(year, subject, practice.slug, "facil"),
+            count: practice.questions.length,
+          }))} />
       </main>
     );
   }

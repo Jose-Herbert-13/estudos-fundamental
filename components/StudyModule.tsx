@@ -1,7 +1,11 @@
+import Link from "next/link";
 import type { Topic } from "@/types/question";
 import { LuLightbulb } from "react-icons/lu";
 
-export function StudyModule({ module }: { module: NonNullable<Topic["module"]> }) {
+export function StudyModule({ module, exercises }: {
+  module: NonNullable<Topic["module"]>;
+  exercises: { href: string; count: number }[];
+}) {
   return (
     <div className="study-module">
       <nav aria-label="Conteúdo do módulo" className="module-index">
@@ -14,6 +18,11 @@ export function StudyModule({ module }: { module: NonNullable<Topic["module"]> }
         <section className="module-section" id={`assunto-${index + 1}`} key={title}>
           <h2>{title}</h2>
           <p>{content}</p>
+          {exercises[index]?.count > 0 && (
+            <Link className="button button-outline" href={exercises[index].href}>
+              Praticar {title} · {exercises[index].count} questões
+            </Link>
+          )}
         </section>
       ))}
       <section id="atividade" className="lesson-panel practice-activity" aria-labelledby="guided-title">

@@ -22,6 +22,7 @@ export interface Topic {
   questions: StudyQuestion[];
   unit?: string;
   practice?: string;
+  moduleSection?: { parent: string; section: number };
   module?: {
     sections: { title: string; content: string }[];
     application: { prompt: string; model: string };
