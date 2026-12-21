@@ -1,12 +1,14 @@
+import { getChapterLessons } from "@/data/textbook";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { LuArrowRight, LuLightbulb } from "react-icons/lu";
 import { PageTitle } from "@/components/StudyUI";
-import { StudyModule } from "@/components/StudyModule";
+import { StudyModule, type LessonExercise } from "@/components/StudyModule";
 import { LevelProgress } from "@/components/ProgressViews";
-import { activityPath, getLevels, getSubjects, getTopic, getTopics, isSubject, levels, progressKey, subjectPath, subjects } from "@/data/curriculum";
+import { activityPath, getLevels, getSubjects, getTopic, getTopics, isSubject, levels, progressKey, subjectPath, subjects, topicPath } from "@/data/curriculum";
 import { gradeKeys, gradeLabel, isGrade } from "@/data/grades";
+import { shuffleQuestion } from "@/utils/shuffleQuestion";
 import { roundSize } from "@/utils/rounds";
 
 export function generateStaticParams() {
@@ -31,15 +33,33 @@ export default async function TopicPage({ params }: Props) {
   if (!topic) notFound();
   const back = { href: subjectPath(year, subject), label: `${subjects[subject].name} · ${gradeLabel(year)}` };
   if (topic.module) {
+    const chapters = topic.module.sections;
+    const topics = getTopics(year, subject);
+    const quickLessons = topics.filter(({ module, moduleSection }) => !module && !moduleSection);
+    const exercises = topics
+      .filter(({ moduleSection }) => moduleSection?.parent === slug)
+      .map((practice, index): LessonExercise => {
+        const [checkpoint, ...review] = [...practice.questions].reverse();
+        const section = practice.moduleSection?.section;
+        const mathFourth = year === "4" && subject === "matematica";
+        const exploration = mathFourth && section === 4
+          ? slug === "operacoes-fracoes-financas" ? "fractions" : "area"
+          : undefined;
+
+        return {
+          href: activityPath(year, subject, practice.slug, "facil"),
+          count: practice.questions.length,
+          checkpoint: shuffleQuestion(checkpoint),
+          review: review.slice(0, 4),
+          exploration,
+          lessons: getChapterLessons(year, subject, slug, chapters[index], index, quickLessons),
+        };
+      });
+
     return (
       <main className={`shell inside tone-${subject}`} id="conteudo">
         <PageTitle back={back} title={topic.name} description={topic.description} />
-        <StudyModule module={topic.module} exercises={getTopics(year, subject)
-          .filter(({ moduleSection }) => moduleSection?.parent === slug)
-          .map((practice) => ({
-            href: activityPath(year, subject, practice.slug, "facil"),
-            count: practice.questions.length,
-          }))} />
+        <StudyModule path={topicPath(year, subject, slug)} module={topic.module} exercises={exercises} />
       </main>
     );
   }

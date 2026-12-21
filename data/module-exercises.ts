@@ -1,3 +1,4 @@
+import { fourthGradeLessonQuestions } from "@/data/fourth-grade-lesson-questions";
 import { fourthGradeMathExamples } from "@/data/fourth-grade-math-practice";
 import type { Grade } from "@/data/grades";
 import type { Subject } from "@/data/lesson-builder";
@@ -77,6 +78,20 @@ export function moduleExercises(grade: Grade, subject: Subject, modules: Topic[]
         explanation,
       }))
       : [];
+
+    const scenario = grade === "4" ? fourthGradeLessonQuestions[slug]?.[section] : undefined;
+    if (scenario) {
+      const [statement, answer, ...remaining] = scenario;
+      const [first, second, third, explanation] = remaining;
+      applications.push({
+        id: questionId(`${grade}/${subject}/${sectionSlug}/${statement}`),
+        statement,
+        options: [answer, first, second, third],
+        correctAnswer: 0,
+        difficulty: "facil",
+        explanation,
+      });
+    }
 
     return {
       slug: sectionSlug,

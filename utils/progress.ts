@@ -3,7 +3,8 @@
 import { useSyncExternalStore } from "react";
 
 type Result = { rounds: number; best: number };
-type Progress = { activities: Record<string, Result>; mistakes: number[] };
+type LessonResult = { step: number; completed: boolean };
+type Progress = { activities: Record<string, Result>; mistakes: number[]; lessons?: Record<string, LessonResult> };
 
 const storageKey = "clube-do-saber-v1";
 const emptyProgress: Progress = { activities: {}, mistakes: [] };
@@ -81,4 +82,14 @@ export function recordRound(path: string, score: number, total: number) {
       },
     };
   });
+}
+
+export function saveLesson(path: string, step: number, completed = false) {
+  publish((current) => ({
+    ...current,
+    lessons: {
+      ...current.lessons,
+      [path]: { step, completed: completed || Boolean(current.lessons?.[path]?.completed) },
+    },
+  }));
 }

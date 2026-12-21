@@ -359,3 +359,79 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .module-section > .button {
   margin-top: 0.85rem;
 }
+
+.lesson-toolbar, .lesson-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.lesson-toolbar { margin-bottom: 14px; }
+.lesson-toolbar label { display: grid; gap: 5px; min-width: 0; font-weight: 700; }
+.lesson-toolbar select {
+  max-width: 100%;
+  padding: 9px 11px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: white;
+  color: inherit;
+  font: inherit;
+}
+.lesson-completed { color: var(--accent); font-weight: 700; }
+.lesson-stage { margin-top: 16px; }
+.lesson-stage h2 { font-size: clamp(1.45rem, 4vw, 1.9rem); }
+.lesson-eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+.lesson-question h3 { font-size: clamp(1.08rem, 3vw, 1.35rem); margin-bottom: 12px; }
+.lesson-block { margin-top: 10px; }
+.lesson-actions { margin-top: 14px; }
+.lesson-review ul { padding-inline-start: 1.25rem; margin-block: 14px; display: grid; gap: 10px; }
+.lesson-exploration {
+  padding: 14px;
+  margin-top: 14px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+}
+.lesson-manipulative {
+  display: grid;
+  gap: 4px;
+  width: min(100%, 25rem);
+  margin-block: 10px;
+}
+.lesson-manipulative-fractions { grid-template-columns: repeat(8, minmax(0, 1fr)); }
+.lesson-manipulative-area { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.lesson-manipulative button {
+  padding: 0;
+  min-height: 44px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  background: white;
+  font: inherit;
+  cursor: pointer;
+}
+.lesson-manipulative button[aria-pressed="true"] { color: white; background: var(--accent); }
+
+.chapter-lessons { margin-top: 18px; }
+.chapter-lesson {
+  border-top: 1px solid var(--line);
+  padding-block: 20px;
+  scroll-margin-top: 90px;
+}
+.chapter-lesson h3 { font-size: 1.2rem; margin-bottom: 8px; }
+.chapter-lesson h4 { font-size: 1rem; }
+.chapter-example, .chapter-exercise {
+  padding: 14px;
+  margin-top: 12px;
+  border-radius: 12px;
+  background: var(--accent-soft);
+}
+.chapter-example ol { padding-inline-start: 1.3rem; margin-top: 5px; }
+.chapter-exercise { background: #f8f6fd; }
+.chapter-lesson .read-aloud { margin-bottom: 8px; }
