@@ -1,0 +1,88 @@
+import type { Textbook } from "@/data/textbook";
+
+export const fourthGradePortugueseChapters: Textbook = {
+  "escrita-pontuacao-e-coesao": {
+    "Grafias e dicionário": [
+      ["Palavras da mesma família", "Palavras da mesma família têm uma parte em comum e sentidos relacionados. Compará-las pode ajudar a lembrar a grafia, especialmente quando sons parecidos são escritos com letras diferentes.",
+        "Por que “chuveiro” começa com ch?", ["Compare chuva, chuvisco e chuveiro. As palavras se ligam pela ideia de água que cai.", "A parte chuv- aparece nas três palavras."],
+        "Qual palavra da família de cheiro ajuda a conferir a grafia de cheirar?", "Cheiro e cheiroso ajudam. As três palavras mantêm a grafia ch."],
+      ["Buscar pela ordem alfabética", "Para localizar uma palavra, compare a primeira letra e depois as seguintes, até encontrar uma diferença. Verbos geralmente aparecem na forma do infinitivo, como cantar ou receber.",
+        "Onde procurar o sentido de “recebemos”?", ["Reconheça que recebemos é uma forma do verbo receber.", "Procure receber na letra R e leia o verbete que combina com a frase."],
+        "Você leu “eles escolheram” e precisa consultar o verbo. Qual palavra procura?", "Escolher, a forma do infinitivo."],
+    ],
+    "Acentuação e sílaba tônica": [
+      ["Ouvir a sílaba mais forte", "Sílaba tônica é a sílaba mais forte na pronúncia. Toda palavra com várias sílabas tem uma sílaba tônica, mas o acento gráfico só aparece quando as regras de escrita pedem.",
+        "Compare papel, lápis e música.", ["Em pa-PEL, a última sílaba é a mais forte. Em LÁ-pis, é a penúltima.", "Em MÚ-si-ca, a força está na antepenúltima."],
+        "Separe as sílabas de janela e marque a mais forte.", "Ja-ne-la. A sílaba tônica é ne, a penúltima."],
+      ["Acento gráfico e posição", "Chamamos de oxítona a palavra com força na última sílaba, de paroxítona a que tem força na penúltima e de proparoxítona a que tem força na antepenúltima. Todas as proparoxítonas têm acento gráfico.",
+        "Descubra por que “lâmpada” tem acento.", ["Separe em lâm-pa-da. A primeira sílaba é a mais forte.", "Contando do fim, lâm é a antepenúltima. A palavra é proparoxítona."],
+        "Em “pássaro”, onde está a sílaba tônica? Por que o acento aparece?", "Pás é a antepenúltima em pás-sa-ro. Toda proparoxítona é acentuada."],
+    ],
+    "Pontuação e fala": [
+      ["Organizar as partes da frase", "O ponto fecha um enunciado. A vírgula pode separar itens de uma lista ou indicar um chamamento. A posição da vírgula ajuda o leitor a perceber o papel de cada palavra.",
+        "Compare “Pedro, chamou a professora?” e “Pedro chamou a professora?”.", ["Na primeira, fala-se com Pedro. A vírgula marca o chamamento.", "Na segunda, pergunta-se se Pedro fez a ação. Pedro é o sujeito."],
+        "Coloque a vírgula em “Lia traga maçãs bananas e uvas” quando o pedido é feito à Lia.", "Lia, traga maçãs, bananas e uvas. Uma vírgula marca o chamamento e outra separa itens da lista."],
+      ["Quem falou?", "Um diálogo escrito precisa mostrar quando o narrador fala e quando uma personagem fala. Na narrativa, podemos usar travessões para abrir as falas e mudar de linha quando troca o falante.",
+        "Transforme “Lia fez uma pergunta e João respondeu que sim” em diálogo.", ["Abra a pergunta de Lia em uma linha: — Você vem?", "Comece a resposta em nova linha: — Sim — respondeu João."],
+        "Transcreva a fala direta de uma personagem que pergunta onde está o caderno.", "Uma possibilidade é escrever em nova linha: — Onde está o caderno? O travessão abre a fala."],
+    ],
+    "Concordância nominal e verbal": [
+      ["O grupo do substantivo", "Artigos e adjetivos mudam para combinar com o substantivo em gênero e número. Localize primeiro o substantivo e descubra se está no singular ou no plural.",
+        "Passe “a folha verde” para o plural.", ["Mude o substantivo folha para folhas.", "Ajuste artigo e adjetivo: as folhas verdes."],
+        "Passe “o vestido amarelo” para o plural.", "Os vestidos amarelos. Artigo, substantivo e adjetivo passam para o plural."],
+      ["Quem faz a ação?", "Descubra quem faz ou sofre a ação da frase. O verbo precisa combinar com esse sujeito. Uma expressão próxima do verbo pode estar no plural sem ser o sujeito.",
+        "Complete “O menino com dois amigos ___ cedo” com chegou ou chegaram.", ["Pergunte quem é o sujeito principal: o menino.", "O singular pede chegou. “Com dois amigos” informa a companhia."],
+        "Complete “As crianças da escola ___ a sala” com arrumou ou arrumaram.", "Arrumaram. O sujeito é “as crianças da escola”. Crianças está no plural."],
+    ],
+    "Pronomes, prefixos, sufixos e articulação": [
+      ["Retomar uma palavra sem confundir o leitor", "Um pronome pode apontar para alguém ou algo que já apareceu. Dê atenção a quem o pronome retoma. Quando há duas possibilidades, repita o nome ou reescreva para evitar dúvida.",
+        "Imagine a frase “Bia encontrou Lia quando ela saía”.", ["Ela pode se referir tanto a Bia quanto a Lia.", "Se Lia estava saindo, escreva “Bia encontrou Lia quando Lia saía” ou “Bia encontrou Lia na saída da escola”, se esse era o lugar."],
+        "Em “Ana pegou o casaco e o vestiu”, a que se refere o segundo o?", "Ao casaco. A frase quer dizer que Ana vestiu o casaco."],
+      ["Partes que mudam o sentido", "Prefixos vêm antes de uma base e sufixos depois. Às vezes eles ajudam a deduzir o sentido de uma palavra nova. Confira se o significado sugerido faz sentido na frase.",
+        "Compare montar, remontar e montagem.", ["Em remontar, re- indica montar de novo em um contexto como remontar um brinquedo.", "Em montagem, o final -agem ajuda a nomear a ação ou o resultado de montar."],
+        "Se alguém releu um bilhete, o que a parte re- indica?", "Repetição. A pessoa leu o bilhete outra vez."],
+    ],
+  },
+  "textos-literarios-publicos-e-estudo": {
+    "Literatura e cenas": [
+      ["Conflito e desfecho", "O conflito é o problema ou a tensão que move uma história. O desfecho mostra o que aconteceu depois das ações das personagens. Localize os acontecimentos que mudam a situação.",
+        "Mila perdeu a chave. Ela refez o caminho e encontrou a chave no banco.", ["O conflito começa quando Mila percebe que perdeu a chave.", "O desfecho é o encontro da chave, depois de ela refazer o caminho."],
+        "Em “O rio subiu e cortou o caminho. O grupo encontrou uma ponte”, qual é o conflito?", "O rio bloquear o caminho. A ponte oferece uma saída para o problema."],
+      ["Rubricas e interpretação", "Rubricas ajudam atores a saber o que fazer ou como falar. Costumam aparecer separadas da fala, por exemplo entre parênteses. Uma mesma frase pode mudar de efeito com a entonação.",
+        "Leia “Lia (sussurrando): Cheguei!”.", ["Lia indica quem fala.", "Sussurrando orienta a voz. A fala que o público ouve é “Cheguei!”."],
+        "Escreva uma rubrica para a personagem dizer “Achei!” com surpresa.", "Uma possibilidade é “(arregalando os olhos)”. A rubrica orienta o gesto e não precisa ser lida como fala."],
+    ],
+    "Instruções, cartas e reclamações": [
+      ["Instruções em ordem", "Um texto de instruções diz o que fazer e em que sequência. Use verbos de ação e indique quantidades quando necessário. Teste se alguém consegue seguir o texto sem sua ajuda.",
+        "Escreva instruções para dobrar uma folha ao meio.", ["Diga o ponto de partida: coloque a folha sobre a mesa.", "Peça para juntar as bordas opostas e marcar a dobra."],
+        "O que falta em “Misture e coloque no pote” se ninguém sabe do que se trata?", "Faltam os materiais ou ingredientes, as quantidades e talvez o que deve acontecer antes da mistura."],
+      ["Uma reclamação com pedido concreto", "Em uma carta de reclamação, diga a quem escreve, descreva o problema com detalhes observáveis e faça um pedido possível. Mantenha um tom respeitoso.",
+        "Você quer que uma lâmpada do corredor da escola seja trocada.", ["Dirija-se ao setor ou à pessoa responsável.", "Indique o corredor e o problema. Peça a troca da lâmpada."],
+        "Melhore o pedido “Está ruim, arrumem isso” para falar da torneira da escola.", "Uma possibilidade é “A torneira do pátio está pingando mesmo fechada. Pedimos que ela seja consertada”."],
+    ],
+    "Notícias, entrevistas e publicidade": [
+      ["Encontrar o fato na notícia", "Uma notícia apresenta fatos de interesse público. Perguntas úteis são o que aconteceu, quem participou, onde e quando. Compare com outra fonte quando precisar confirmar um dado.",
+        "Leia “A turma do 4º ano abriu uma feira de leitura na biblioteca na terça”.", ["O fato é a abertura da feira de leitura.", "A turma é quem participou, a biblioteca é o lugar e terça é a indicação de tempo."],
+        "Se a frase só dissesse “Abriu uma feira de leitura”, que dados você pediria?", "Quem organizou, onde ocorreu e quando ocorreu são exemplos de informações que faltam."],
+      ["Distinguir informação e convite para comprar", "Uma entrevista organiza perguntas e respostas. Um anúncio tenta convencer alguém a agir, muitas vezes comprar. Expressões de urgência, promessa ou elogio exagerado ajudam a identificar essa intenção.",
+        "Compare “Quando a feira começa?” com “Corra e garanta já o seu!”.", ["A primeira frase solicita informação e pode aparecer em uma entrevista.", "A segunda faz um convite urgente para agir, recurso comum em publicidade."],
+        "Em “Só hoje: compre dois e ganhe um”, qual palavra ou expressão cria urgência?", "Só hoje. A expressão sugere que a oportunidade termina em pouco tempo."],
+    ],
+    "Pesquisa e verbetes": [
+      ["Comparar fontes e registrar autoria", "Antes de copiar um dado, confira quem escreveu, quando publicou e de onde veio a informação. Se dois textos discordam, pergunte se tratam do mesmo lugar, período ou situação.",
+        "Dois textos informam tamanhos diferentes para uma tartaruga.", ["Confira se falam da mesma espécie e se descrevem um filhote ou um adulto.", "Registre o título e o autor ou instituição de cada fonte para poder voltar a ela."],
+        "O que anotar além de “vi na internet”?", "Título, autor ou instituição, link e data de publicação quando disponível."],
+      ["Escrever um verbete", "Um verbete explica o significado de um termo em linguagem direta. Comece indicando o que ele é. Depois acrescente uma característica ou exemplo que ajude a distinguir o termo.",
+        "Escreva um verbete para “reciclagem”.", ["Comece pela definição: reciclagem é a transformação de materiais descartados em matéria-prima ou novos produtos.", "Inclua um exemplo: papel usado pode passar por um processo para fabricar novas folhas."],
+        "Escreva uma primeira frase de verbete para “pictograma”.", "Uma possibilidade é “Pictograma é uma representação que usa desenhos ou símbolos para comunicar informações”."],
+    ],
+    "Planejamento e oralidade": [
+      ["Planejar o que seu público precisa saber", "Escolha o objetivo da fala ou do texto antes de começar. Quem já conhece o assunto pode acompanhar explicações mais curtas. Quem está ouvindo pela primeira vez precisa de exemplos e explicações de termos.",
+        "Prepare uma fala de um minuto para explicar a coleta seletiva a uma turma menor.", ["Comece dizendo o que é separar resíduos por tipo.", "Use dois objetos conhecidos, como papel e garrafa plástica, para dar um exemplo."],
+        "Que exemplo pode ajudar a explicar economia de água para colegas menores?", "Você pode comparar deixar a torneira aberta durante toda a escovação com abrir só para enxaguar."],
+      ["Ensaiar e fazer pausas", "Numa apresentação, pausas permitem que o público acompanhe as ideias. Apoie-se em palavras-chave, fale em volume confortável e olhe para as pessoas quando estiver explicando.",
+        "Você tem três fatos sobre uma horta para apresentar.", ["Anote uma palavra-chave para cada fato, na ordem.", "Diga um fato por vez e faça uma pequena pausa antes de seguir."],
+        "Um colega não entendeu uma parte. O que você pode fazer além de repetir mais alto?", "Explicar com outras palavras, dar um exemplo e fazer uma pausa para confirmar se a ideia ficou clara."],
+    ],
+  },
+};

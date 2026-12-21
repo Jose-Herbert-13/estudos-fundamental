@@ -1,0 +1,33 @@
+export const additionalScienceCases = {
+  "materiais-nutricao-e-instrumentos": `
+Propriedades medidas separadamente | Compare metal e plástico para o cabo de uma panela. | Muitos plásticos conduzem menos calor que o metal. A escolha também depende de resistir à temperatura. | A transparência prova que um material conduz bem o calor? | Não. São propriedades diferentes.
+Da água líquida às gotas | Uma poça desaparece numa tarde seca. | Parte da água passa ao ar por evaporação. O resfriamento do vapor pode originar gotículas por condensação. | Que etapa leva água da superfície para dentro do solo? | Infiltração.
+Reduzir, reutilizar e reciclar | Uma família usa numa compra a sacola que levou de casa. | Ela reutiliza o mesmo objeto. Reciclar seria transformar o material para outra produção. | Transformar papel usado em novas folhas é qual dos três processos? | Reciclagem.
+Sistemas em conjunto | O pão fornece nutrientes que podem chegar a partes afastadas do corpo. | A digestão ajuda a tornar nutrientes disponíveis. A circulação os distribui após a absorção. | Que sistema faz as trocas de gases com o ar? | O sistema respiratório.
+Rotação e pontos de referência | Uma estrela parece mudar de posição ao longo da noite. | A Terra gira. Quem observa na superfície muda sua orientação ao longo do dia. | Estrelas da mesma constelação precisam estar próximas umas das outras? | Não necessariamente. Podem apenas parecer próximas vistas da Terra.
+Instrumentos adequados à escala | Você quer observar os nervos de uma folha. | Uma lupa amplia detalhes de um objeto próximo. Registre só os detalhes que conseguiu ver. | Que instrumento é usado para investigar objetos muito distantes no céu? | Um telescópio.
+`,
+  "misturas-corpo-e-estrutura-da-terra": `
+Separar pela propriedade | Uma amostra contém areia e água. | Um filtro adequado retém grãos de areia. A água passa pelo filtro. | Um filtro comum retém sal dissolvido? | Não. O sal dissolvido passa com a água. A evaporação pode deixar o sal separado.
+Avaliar um material pelo ciclo de uso | Compare uma garrafa retornável com uma descartável. | Considere quantas vezes será usada, o transporte e o destino final. A origem do material não basta para comparar impactos. | Por que saber o número de reutilizações é importante? | Para avaliar quantas embalagens novas podem ser evitadas.
+Dos tecidos aos sistemas | Estude um músculo ligado ao movimento. | Células musculares formam tecido muscular. Um órgão pode reunir tecidos com funções diferentes. | Onde se encaixa um sistema nessa organização? | Ele reúne órgãos e estruturas que atuam em conjunto.
+Coordenação de um gesto | Pegue um caderno dobrando o cotovelo. | O sistema nervoso coordena sinais. Músculos exercem força e a articulação permite o movimento dos ossos. | Que estruturas participam quando você estende o braço? | Músculos, ossos e articulações, coordenados pelo sistema nervoso.
+Rotação e iluminação | Ilumine um globo por um lado e gire-o lentamente. | Uma marca entra e sai da área iluminada. O modelo ajuda a explicar a alternância de dia e noite. | Qual o nome do movimento em torno do próprio eixo? | Rotação.
+`,
+  "energia-ecossistemas-e-planeta": `
+Rampa e condução | Uma pessoa usa uma rampa para subir uma caixa. | A rampa aumenta o caminho e pode reduzir a força necessária. A força muda com a inclinação. | Como se chama a transferência de calor ao longo de uma colher de metal? | Condução.
+Energia útil e outros efeitos | Um motor usa energia do combustível para produzir movimento. | Parte dessa energia resulta em trabalho. Outra parte é transferida ao ambiente como calor. | Avaliar apenas o movimento revela o consumo e os impactos do motor? | Não. Também precisamos considerar combustível e energia transferida ao ambiente.
+Fatores que afetam populações | Uma lagoa perde água numa seca prolongada. | O espaço aquático encolhe. Populações com necessidades diferentes podem reagir de modos diferentes. | Que registro ajuda a investigar mudanças? | Compare nível da água e observações de seres vivos no mesmo lugar ao longo do tempo.
+Comparar indicadores proporcionalmente | Uma cidade registra 40 casos em mil pessoas e outra 60 em três mil. | Na primeira são 4%. Na segunda, 2%. O número total sozinho pode enganar. | O que fixar antes de comparar as taxas? | Período, definição do caso e forma de obter os dados.
+Distinguir efeito estufa e ozônio | Compare dois efeitos da atmosfera sobre radiações. | O efeito estufa interfere na saída de radiação infravermelha. O ozônio estratosférico absorve parte importante da ultravioleta. | Que radiação está ligada ao papel de proteção da camada de ozônio? | Radiação ultravioleta.
+Placas, tremores e água do mar | Compare um mapa de terremotos com um mapa de placas. | Muitos tremores aparecem perto de bordas. Nesses locais as placas interagem. | Todo tremor submarino gera tsunami? | Não. O deslocamento de água precisa ser suficiente.
+`,
+  "circuitos-reproducao-e-clima": `
+Disponibilidade e impacto das fontes | Uma escola considera instalar painéis solares. | Compare a quantidade de Sol, o horário de consumo e os custos. O Sol é fonte renovável e a geração varia. | Por que uma fonte renovável não produz necessariamente o mesmo todo dia? | A disponibilidade pode variar com o clima e o horário.
+Calcular a energia consumida | Uma lâmpada de 20 W fica ligada por 5 h. | Converta 20 W em 0,020 kW. Multiplique pelo tempo para obter 0,10 kWh. | Qual é o consumo de 30 W em 4 h? | 0,12 kWh.
+Comparar modos de reprodução | Compare o brotamento e um processo que une gametas. | No brotamento não há união de gametas. Na reprodução sexuada, a combinação de material genético contribui para a variação. | Em qual modo ocorre união de gametas? | Na reprodução sexuada.
+Cuidado e respeito aos limites | Uma mensagem sem autor dá conselhos sobre o corpo. | Procure materiais de saúde identificados e adultos de confiança. Ninguém deve ser pressionado a revelar detalhes pessoais. | Se alguém não quer falar sobre o próprio corpo, como agir? | Respeite o limite e não insista.
+Geometria das fases | A Lua dá uma volta ao redor da Terra enquanto o Sol ilumina aproximadamente metade dela. | De posições diferentes vemos porções diferentes da metade iluminada. Eclipses exigem alinhamento mais específico. | As fases são normalmente causadas pela sombra da Terra? | Não. Resultam das posições do Sol, da Terra e da Lua.
+Tempo de hoje e padrões de longo prazo | Uma turma mede 30 °C num dia de inverno. | A medida descreve o tempo daquele dia. Para caracterizar o clima, reúna registros de muitos anos. | Um dia de chuva permite dizer que a região é chuvosa? | Não. Compare frequência e quantidade de chuva em períodos longos.
+`,
+};
